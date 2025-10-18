@@ -1,0 +1,163 @@
+# ==========================================
+#   SPRING BOOT MULTI-MODULE PROJECT (ROOT)
+# ==========================================
+
+# -----------------------------
+# Build Artifacts
+# -----------------------------
+target/
+build/
+out/
+
+# Ignore build artifacts in submodules
+*/target/
+*/build/
+**/generated/
+**/generated-sources/
+
+# Maven Wrapper and Backups
+.mvn/
+mvnw
+mvnw.cmd
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Compiled Classes and JARs
+*.class
+*.jar
+*.war
+*.ear
+BOOT-INF/
+META-INF/
+
+# -----------------------------
+# Logs and Temporary Files
+# -----------------------------
+logs/
+*.log
+*.out
+*.tmp
+*.pid
+*.seed
+*.pid.lock
+
+# -----------------------------
+# Configuration and Secrets
+# -----------------------------
+# Ignore sensitive/local Spring Boot config files
+**/application.yml
+**/application.yaml
+**/application.properties
+**/application-*.yml
+**/application-*.yaml
+**/application-*.properties
+
+# Keep example/template configs
+!**/application-example.yml
+!**/application-template.yml
+!**/application-example.properties
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local credentials or key files
+*.key
+*.pem
+*.crt
+*.jks
+*.p12
+*.keystore
+*.truststore
+
+# -----------------------------
+# IDEs and Editors
+# -----------------------------
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+/nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# -----------------------------
+# OS and Miscellaneous
+# -----------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+*.bak
+*.orig
+*.rej
+ProductionConsiderations.txt
+RunApp.txt
+
+# -----------------------------
+# Docker and Containerization
+# -----------------------------
+docker-compose.override.yml
+docker-compose.dev.yml
+.docker/
+*.tar
+*.tgz
+*.pid
+*.pid.lock
+
+# -----------------------------
+# Testing and Coverage
+# -----------------------------
+test-output/
+surefire-reports/
+failsafe-reports/
+jacoco.exec
+jacoco/
+*.lcov
+coverage/
+reports/
+
+# -----------------------------
+# Microservice Modules (Specific)
+# -----------------------------
+uberclone.eureka/target/
+uberclone.apigateway/target/
+uberclone.user-service/target/
+uberclone.ride-service/target/
+uberclone.location-service/target/
+uberclone.notification-service/target/
+uberclone.grpc-common/target/
+
+uberclone.eureka/build/
+uberclone.apigateway/build/
+uberclone.user-service/build/
+uberclone.ride-service/build/
+uberclone.location-service/build/
+uberclone.notification-service/build/
+uberclone.grpc-common/build/
+
+# -----------------------------
+# Local Runtime Files
+# -----------------------------
+*.pid
+*.pid.lock

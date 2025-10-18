@@ -1,0 +1,39 @@
+syntax = "proto3";
+
+option java_multiple_files = true;
+option java_package = "com.mazen.uberclone.grpc";
+
+service LocationGrpcService {
+  rpc GetNearbyDrivers(NearbyDriversGrpcRequest) returns (NearbyDriversGrpcResponse);
+  rpc UpdateDriverLocation(UpdateLocationGrpcRequest) returns (UpdateLocationGrpcResponse);
+}
+
+message NearbyDriversGrpcRequest {
+  double latitude = 1;
+  double longitude = 2;
+  double radiusKm = 3;
+}
+
+message NearbyDriversGrpcResponse {
+  repeated DriverLocationGrpc drivers = 1;
+}
+
+message DriverLocationGrpc {
+  string driverId = 1;
+  double latitude = 2;
+  double longitude = 3;
+  bool isAvailable = 4;
+}
+
+message UpdateLocationGrpcRequest {
+  string driverId = 1;
+  double latitude = 2;
+  double longitude = 3;
+  bool isAvailable = 4;
+}
+
+message UpdateLocationGrpcResponse {
+  bool success = 1;
+  string message = 2;
+}
+
